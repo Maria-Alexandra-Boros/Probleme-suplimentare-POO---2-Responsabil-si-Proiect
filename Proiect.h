@@ -26,6 +26,12 @@ class Proiect
 
     //operator=
     Proiect& operator=(const Proiect& p);
+
+    const char* getAcronim() const;
+
+    int getDurata() const;
+
+    const Responsabil& getResponsabil() const;
 };
 
 #endif

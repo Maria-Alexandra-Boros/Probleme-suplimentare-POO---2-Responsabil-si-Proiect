@@ -19,10 +19,10 @@ Responsabil::Responsabil(const char* nume, int vechime):vechime(vechime)
 }
 
 //copie profunda
-Responsabil::Responsabil(const Responsabil& another): vechime(another.vechime)
+Responsabil::Responsabil(const Responsabil& r): vechime(r.vechime)
 {
-    nume= new char[strlen(another.nume)+1];
-    strcpy(nume,another.nume);
+    nume= new char[strlen(r.nume)+1];
+    strcpy(nume,r.nume);
 }
 
 //destructor
@@ -51,4 +51,15 @@ Responsabil& Responsabil::operator=(const Responsabil& r)
 
         vechime=r.vechime;
     }
+    return *this;
+}
+
+const char* Responsabil::getNume() const
+{
+    return nume;
+}
+
+int Responsabil::getVechime() const
+{
+    return vechime;
 }

@@ -53,5 +53,20 @@ Proiect& Proiect::operator=(const Proiect& p)
 
         durata=p.durata;
         *resp=*p.resp;
-       }
+      }
+      return *this;
+}
+
+const char* Proiect::getAcronim() const{
+    return acronim;
+}
+
+int Proiect::getDurata() const
+{
+    return durata;
+}
+
+const Responsabil& Proiect::getResponsabil() const
+{
+    return *resp;
 }

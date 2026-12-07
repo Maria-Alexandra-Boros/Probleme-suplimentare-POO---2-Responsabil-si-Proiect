@@ -23,6 +23,10 @@ class Responsabil
     int verificareVechime(int vechime);
 
     Responsabil& operator=(const Responsabil& r);
+
+    const char* getNume() const;
+
+    int getVechime() const;
 };
 
 #endif
