@@ -10,6 +10,8 @@ class Responsabil
     char *nume;
     int vechime;
 
+    static int verificareVechime(int vechime);
+
     public:
     //constructor fara parametri
     Responsabil();
@@ -20,13 +22,14 @@ class Responsabil
     //destructor
     ~Responsabil();
 
-    int verificareVechime(int vechime);
-
     Responsabil& operator=(const Responsabil& r);
 
     const char* getNume() const;
 
     int getVechime() const;
+
+    friend std::istream& operator>>(std::istream& in, Responsabil& r);
+    friend std::ostream& operator<<(std::ostream& out, const Responsabil& r);
 };
 
 #endif
